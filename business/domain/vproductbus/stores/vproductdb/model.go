@@ -3,7 +3,7 @@ package vproductdb
 import (
 	"time"
 
-	"github.com/ardanlabs/service/business/domain/vproductbus"
+	"github.com/baizhigit/go-service/business/domain/vproductbus"
 	"github.com/google/uuid"
 )
 

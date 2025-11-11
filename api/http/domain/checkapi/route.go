@@ -3,9 +3,9 @@ package checkapi
 import (
 	"net/http"
 
-	"github.com/ardanlabs/service/app/domain/checkapp"
-	"github.com/ardanlabs/service/foundation/logger"
-	"github.com/ardanlabs/service/foundation/web"
+	"github.com/baizhigit/go-service/app/domain/checkapp"
+	"github.com/baizhigit/go-service/foundation/logger"
+	"github.com/baizhigit/go-service/foundation/web"
 	"github.com/jmoiron/sqlx"
 )
 

@@ -4,10 +4,10 @@ import (
 	"context"
 	"net/http"
 
-	"github.com/ardanlabs/service/app/api/errs"
-	"github.com/ardanlabs/service/app/api/mid"
-	"github.com/ardanlabs/service/foundation/logger"
-	"github.com/ardanlabs/service/foundation/web"
+	"github.com/baizhigit/go-service/app/api/errs"
+	"github.com/baizhigit/go-service/app/api/mid"
+	"github.com/baizhigit/go-service/foundation/logger"
+	"github.com/baizhigit/go-service/foundation/web"
 )
 
 var codeStatus [17]int

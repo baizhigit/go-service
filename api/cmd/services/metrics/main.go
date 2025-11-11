@@ -14,11 +14,11 @@ import (
 	"time"
 
 	"github.com/ardanlabs/conf/v3"
-	"github.com/ardanlabs/service/api/cmd/services/metrics/collector"
-	"github.com/ardanlabs/service/api/cmd/services/metrics/publisher"
-	expvarsrv "github.com/ardanlabs/service/api/cmd/services/metrics/publisher/expvar"
-	prometheussrv "github.com/ardanlabs/service/api/cmd/services/metrics/publisher/prometheus"
-	"github.com/ardanlabs/service/foundation/logger"
+	"github.com/baizhigit/go-service/api/cmd/services/metrics/collector"
+	"github.com/baizhigit/go-service/api/cmd/services/metrics/publisher"
+	expvarsrv "github.com/baizhigit/go-service/api/cmd/services/metrics/publisher/expvar"
+	prometheussrv "github.com/baizhigit/go-service/api/cmd/services/metrics/publisher/prometheus"
+	"github.com/baizhigit/go-service/foundation/logger"
 )
 
 var build = "develop"

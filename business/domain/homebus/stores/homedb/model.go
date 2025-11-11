@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/ardanlabs/service/business/domain/homebus"
+	"github.com/baizhigit/go-service/business/domain/homebus"
 	"github.com/google/uuid"
 )
 

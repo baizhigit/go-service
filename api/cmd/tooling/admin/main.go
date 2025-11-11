@@ -9,9 +9,9 @@ import (
 	"os"
 
 	"github.com/ardanlabs/conf/v3"
-	"github.com/ardanlabs/service/api/cmd/tooling/admin/commands"
-	"github.com/ardanlabs/service/business/api/sqldb"
-	"github.com/ardanlabs/service/foundation/logger"
+	"github.com/baizhigit/go-service/api/cmd/tooling/admin/commands"
+	"github.com/baizhigit/go-service/business/api/sqldb"
+	"github.com/baizhigit/go-service/foundation/logger"
 	"github.com/google/uuid"
 )
 

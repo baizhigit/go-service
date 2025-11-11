@@ -3,8 +3,8 @@ package homedb
 import (
 	"fmt"
 
-	"github.com/ardanlabs/service/business/api/order"
-	"github.com/ardanlabs/service/business/domain/homebus"
+	"github.com/baizhigit/go-service/business/api/order"
+	"github.com/baizhigit/go-service/business/domain/homebus"
 )
 
 var orderByFields = map[string]string{

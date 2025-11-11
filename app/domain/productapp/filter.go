@@ -3,8 +3,8 @@ package productapp
 import (
 	"strconv"
 
-	"github.com/ardanlabs/service/business/domain/productbus"
-	"github.com/ardanlabs/service/foundation/validate"
+	"github.com/baizhigit/go-service/business/domain/productbus"
+	"github.com/baizhigit/go-service/foundation/validate"
 	"github.com/google/uuid"
 )
 

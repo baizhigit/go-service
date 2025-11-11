@@ -3,8 +3,8 @@ package vproductapp
 import (
 	"strconv"
 
-	"github.com/ardanlabs/service/business/domain/vproductbus"
-	"github.com/ardanlabs/service/foundation/validate"
+	"github.com/baizhigit/go-service/business/domain/vproductbus"
+	"github.com/baizhigit/go-service/foundation/validate"
 	"github.com/google/uuid"
 )
 

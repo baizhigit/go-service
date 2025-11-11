@@ -6,10 +6,10 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/ardanlabs/service/business/api/order"
-	"github.com/ardanlabs/service/business/api/sqldb"
-	"github.com/ardanlabs/service/business/domain/vproductbus"
-	"github.com/ardanlabs/service/foundation/logger"
+	"github.com/baizhigit/go-service/business/api/order"
+	"github.com/baizhigit/go-service/business/api/sqldb"
+	"github.com/baizhigit/go-service/business/domain/vproductbus"
+	"github.com/baizhigit/go-service/foundation/logger"
 	"github.com/jmoiron/sqlx"
 )
 

@@ -5,8 +5,8 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/ardanlabs/service/foundation/logger"
-	"github.com/ardanlabs/service/foundation/web"
+	"github.com/baizhigit/go-service/foundation/logger"
+	"github.com/baizhigit/go-service/foundation/web"
 )
 
 // Logger writes information about the request to the logs.

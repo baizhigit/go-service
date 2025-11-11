@@ -6,14 +6,14 @@ import (
 	"os"
 	"testing"
 
-	authbuild "github.com/ardanlabs/service/api/cmd/services/auth/build/all"
-	salesbuild "github.com/ardanlabs/service/api/cmd/services/sales/build/all"
-	"github.com/ardanlabs/service/api/http/api/apitest"
-	"github.com/ardanlabs/service/api/http/api/mux"
-	"github.com/ardanlabs/service/app/api/auth"
-	"github.com/ardanlabs/service/app/api/authclient"
-	"github.com/ardanlabs/service/business/api/dbtest"
-	"github.com/ardanlabs/service/foundation/docker"
+	authbuild "github.com/baizhigit/go-service/api/cmd/services/auth/build/all"
+	salesbuild "github.com/baizhigit/go-service/api/cmd/services/sales/build/all"
+	"github.com/baizhigit/go-service/api/http/api/apitest"
+	"github.com/baizhigit/go-service/api/http/api/mux"
+	"github.com/baizhigit/go-service/app/api/auth"
+	"github.com/baizhigit/go-service/app/api/authclient"
+	"github.com/baizhigit/go-service/business/api/dbtest"
+	"github.com/baizhigit/go-service/foundation/docker"
 )
 
 var c *docker.Container

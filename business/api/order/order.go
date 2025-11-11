@@ -6,7 +6,7 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/ardanlabs/service/foundation/validate"
+	"github.com/baizhigit/go-service/foundation/validate"
 )
 
 // Set of directions for data ordering.

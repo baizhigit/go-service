@@ -4,13 +4,13 @@ import (
 	"context"
 	"errors"
 
-	"github.com/ardanlabs/service/app/api/auth"
-	"github.com/ardanlabs/service/app/api/authclient"
-	"github.com/ardanlabs/service/app/api/errs"
-	"github.com/ardanlabs/service/business/domain/homebus"
-	"github.com/ardanlabs/service/business/domain/productbus"
-	"github.com/ardanlabs/service/business/domain/userbus"
-	"github.com/ardanlabs/service/foundation/logger"
+	"github.com/baizhigit/go-service/app/api/auth"
+	"github.com/baizhigit/go-service/app/api/authclient"
+	"github.com/baizhigit/go-service/app/api/errs"
+	"github.com/baizhigit/go-service/business/domain/homebus"
+	"github.com/baizhigit/go-service/business/domain/productbus"
+	"github.com/baizhigit/go-service/business/domain/userbus"
+	"github.com/baizhigit/go-service/foundation/logger"
 	"github.com/google/uuid"
 )
 

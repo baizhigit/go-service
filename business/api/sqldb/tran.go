@@ -3,7 +3,7 @@ package sqldb
 import (
 	"fmt"
 
-	"github.com/ardanlabs/service/business/api/transaction"
+	"github.com/baizhigit/go-service/business/api/transaction"
 	"github.com/jmoiron/sqlx"
 )
 

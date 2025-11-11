@@ -10,9 +10,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ardanlabs/service/app/api/auth"
-	"github.com/ardanlabs/service/business/api/dbtest"
-	"github.com/ardanlabs/service/business/domain/userbus/stores/userdb"
+	"github.com/baizhigit/go-service/app/api/auth"
+	"github.com/baizhigit/go-service/business/api/dbtest"
+	"github.com/baizhigit/go-service/business/domain/userbus/stores/userdb"
 	"github.com/go-json-experiment/json"
 	"github.com/golang-jwt/jwt/v4"
 )

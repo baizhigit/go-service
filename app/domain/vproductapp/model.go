@@ -3,7 +3,7 @@ package vproductapp
 import (
 	"time"
 
-	"github.com/ardanlabs/service/business/domain/vproductbus"
+	"github.com/baizhigit/go-service/business/domain/vproductbus"
 )
 
 // QueryParams represents the set of possible query strings.

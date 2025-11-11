@@ -5,8 +5,8 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/ardanlabs/service/business/api/migrate"
-	"github.com/ardanlabs/service/business/api/sqldb"
+	"github.com/baizhigit/go-service/business/api/migrate"
+	"github.com/baizhigit/go-service/business/api/sqldb"
 )
 
 // Seed loads test data into the database.

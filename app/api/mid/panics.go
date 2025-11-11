@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"runtime/debug"
 
-	"github.com/ardanlabs/service/app/api/metrics"
+	"github.com/baizhigit/go-service/app/api/metrics"
 )
 
 // Panics recovers from panics and converts the panic to an error so it is

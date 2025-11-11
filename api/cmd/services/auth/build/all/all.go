@@ -2,13 +2,13 @@
 package all
 
 import (
-	"github.com/ardanlabs/service/api/http/api/mux"
-	"github.com/ardanlabs/service/api/http/domain/authapi"
-	"github.com/ardanlabs/service/api/http/domain/checkapi"
-	"github.com/ardanlabs/service/business/api/delegate"
-	"github.com/ardanlabs/service/business/domain/userbus"
-	"github.com/ardanlabs/service/business/domain/userbus/stores/userdb"
-	"github.com/ardanlabs/service/foundation/web"
+	"github.com/baizhigit/go-service/api/http/api/mux"
+	"github.com/baizhigit/go-service/api/http/domain/authapi"
+	"github.com/baizhigit/go-service/api/http/domain/checkapi"
+	"github.com/baizhigit/go-service/business/api/delegate"
+	"github.com/baizhigit/go-service/business/domain/userbus"
+	"github.com/baizhigit/go-service/business/domain/userbus/stores/userdb"
+	"github.com/baizhigit/go-service/foundation/web"
 )
 
 // Routes constructs the add value which provides the implementation of

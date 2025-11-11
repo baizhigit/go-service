@@ -5,10 +5,10 @@ import (
 	"context"
 	"errors"
 
-	"github.com/ardanlabs/service/app/api/errs"
-	"github.com/ardanlabs/service/app/api/mid"
-	"github.com/ardanlabs/service/business/domain/productbus"
-	"github.com/ardanlabs/service/business/domain/userbus"
+	"github.com/baizhigit/go-service/app/api/errs"
+	"github.com/baizhigit/go-service/app/api/mid"
+	"github.com/baizhigit/go-service/business/domain/productbus"
+	"github.com/baizhigit/go-service/business/domain/userbus"
 )
 
 // App manages the set of app layer api functions for the tran domain.

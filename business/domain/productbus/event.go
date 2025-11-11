@@ -4,8 +4,8 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/ardanlabs/service/business/api/delegate"
-	"github.com/ardanlabs/service/business/domain/userbus"
+	"github.com/baizhigit/go-service/business/api/delegate"
+	"github.com/baizhigit/go-service/business/domain/userbus"
 	"github.com/go-json-experiment/json"
 )
 

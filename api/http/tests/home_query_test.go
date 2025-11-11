@@ -5,10 +5,10 @@ import (
 	"net/http"
 	"sort"
 
-	"github.com/ardanlabs/service/api/http/api/apitest"
-	"github.com/ardanlabs/service/app/api/page"
-	"github.com/ardanlabs/service/app/domain/homeapp"
-	"github.com/ardanlabs/service/business/domain/homebus"
+	"github.com/baizhigit/go-service/api/http/api/apitest"
+	"github.com/baizhigit/go-service/app/api/page"
+	"github.com/baizhigit/go-service/app/domain/homeapp"
+	"github.com/baizhigit/go-service/business/domain/homebus"
 	"github.com/google/go-cmp/cmp"
 )
 

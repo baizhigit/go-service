@@ -1,7 +1,7 @@
 package authclient
 
 import (
-	"github.com/ardanlabs/service/app/api/auth"
+	"github.com/baizhigit/go-service/app/api/auth"
 	"github.com/google/uuid"
 )
 

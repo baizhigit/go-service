@@ -3,7 +3,7 @@ package vproductapi
 import (
 	"net/http"
 
-	"github.com/ardanlabs/service/app/domain/vproductapp"
+	"github.com/baizhigit/go-service/app/domain/vproductapp"
 )
 
 func parseQueryParams(r *http.Request) (vproductapp.QueryParams, error) {

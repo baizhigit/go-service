@@ -3,7 +3,7 @@ package productdb
 import (
 	"time"
 
-	"github.com/ardanlabs/service/business/domain/productbus"
+	"github.com/baizhigit/go-service/business/domain/productbus"
 	"github.com/google/uuid"
 )
 

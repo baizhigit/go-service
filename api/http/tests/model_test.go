@@ -3,14 +3,14 @@ package tests
 import (
 	"time"
 
-	"github.com/ardanlabs/service/app/api/errs"
-	"github.com/ardanlabs/service/app/domain/homeapp"
-	"github.com/ardanlabs/service/app/domain/productapp"
-	"github.com/ardanlabs/service/app/domain/userapp"
-	"github.com/ardanlabs/service/app/domain/vproductapp"
-	"github.com/ardanlabs/service/business/domain/homebus"
-	"github.com/ardanlabs/service/business/domain/productbus"
-	"github.com/ardanlabs/service/business/domain/userbus"
+	"github.com/baizhigit/go-service/app/api/errs"
+	"github.com/baizhigit/go-service/app/domain/homeapp"
+	"github.com/baizhigit/go-service/app/domain/productapp"
+	"github.com/baizhigit/go-service/app/domain/userapp"
+	"github.com/baizhigit/go-service/app/domain/vproductapp"
+	"github.com/baizhigit/go-service/business/domain/homebus"
+	"github.com/baizhigit/go-service/business/domain/productbus"
+	"github.com/baizhigit/go-service/business/domain/userbus"
 )
 
 func toErrorPtr(err errs.Error) *errs.Error {

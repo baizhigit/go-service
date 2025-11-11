@@ -8,9 +8,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ardanlabs/service/app/api/auth"
-	"github.com/ardanlabs/service/business/domain/userbus"
-	"github.com/ardanlabs/service/foundation/logger"
+	"github.com/baizhigit/go-service/app/api/auth"
+	"github.com/baizhigit/go-service/business/domain/userbus"
+	"github.com/baizhigit/go-service/foundation/logger"
 	"github.com/golang-jwt/jwt/v4"
 	"github.com/google/uuid"
 	"github.com/jmoiron/sqlx"

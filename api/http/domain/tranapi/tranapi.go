@@ -5,9 +5,9 @@ import (
 	"context"
 	"net/http"
 
-	"github.com/ardanlabs/service/app/api/errs"
-	"github.com/ardanlabs/service/app/domain/tranapp"
-	"github.com/ardanlabs/service/foundation/web"
+	"github.com/baizhigit/go-service/app/api/errs"
+	"github.com/baizhigit/go-service/app/domain/tranapp"
+	"github.com/baizhigit/go-service/foundation/web"
 )
 
 type api struct {

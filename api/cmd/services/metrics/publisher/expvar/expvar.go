@@ -8,7 +8,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/ardanlabs/service/foundation/logger"
+	"github.com/baizhigit/go-service/foundation/logger"
 	"github.com/go-json-experiment/json"
 )
 

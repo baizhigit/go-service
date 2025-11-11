@@ -8,10 +8,10 @@ import (
 	"net/mail"
 	"time"
 
-	"github.com/ardanlabs/service/business/api/delegate"
-	"github.com/ardanlabs/service/business/api/order"
-	"github.com/ardanlabs/service/business/api/transaction"
-	"github.com/ardanlabs/service/foundation/logger"
+	"github.com/baizhigit/go-service/business/api/delegate"
+	"github.com/baizhigit/go-service/business/api/order"
+	"github.com/baizhigit/go-service/business/api/transaction"
+	"github.com/baizhigit/go-service/foundation/logger"
 	"github.com/google/uuid"
 	"golang.org/x/crypto/bcrypt"
 )

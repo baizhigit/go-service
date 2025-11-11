@@ -3,7 +3,7 @@ package userbus
 import (
 	"fmt"
 
-	"github.com/ardanlabs/service/business/api/delegate"
+	"github.com/baizhigit/go-service/business/api/delegate"
 	"github.com/go-json-experiment/json"
 	"github.com/google/uuid"
 )

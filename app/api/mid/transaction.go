@@ -6,8 +6,8 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/ardanlabs/service/business/api/transaction"
-	"github.com/ardanlabs/service/foundation/logger"
+	"github.com/baizhigit/go-service/business/api/transaction"
+	"github.com/baizhigit/go-service/foundation/logger"
 )
 
 // BeginCommitRollback starts a transaction around all the calls within the

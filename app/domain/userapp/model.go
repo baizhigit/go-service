@@ -5,9 +5,9 @@ import (
 	"net/mail"
 	"time"
 
-	"github.com/ardanlabs/service/app/api/errs"
-	"github.com/ardanlabs/service/business/domain/userbus"
-	"github.com/ardanlabs/service/foundation/validate"
+	"github.com/baizhigit/go-service/app/api/errs"
+	"github.com/baizhigit/go-service/business/domain/userbus"
+	"github.com/baizhigit/go-service/foundation/validate"
 )
 
 // QueryParams represents the set of possible query strings.

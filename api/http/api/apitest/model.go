@@ -1,6 +1,6 @@
 package apitest
 
-import "github.com/ardanlabs/service/business/api/dbtest"
+import "github.com/baizhigit/go-service/business/api/dbtest"
 
 // User extends the dbtest user for api test support.
 type User struct {

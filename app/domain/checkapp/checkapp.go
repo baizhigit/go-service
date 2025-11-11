@@ -7,8 +7,8 @@ import (
 	"runtime"
 	"time"
 
-	"github.com/ardanlabs/service/business/api/sqldb"
-	"github.com/ardanlabs/service/foundation/logger"
+	"github.com/baizhigit/go-service/business/api/sqldb"
+	"github.com/baizhigit/go-service/foundation/logger"
 	"github.com/jmoiron/sqlx"
 )
 

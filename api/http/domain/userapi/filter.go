@@ -3,7 +3,7 @@ package userapi
 import (
 	"net/http"
 
-	"github.com/ardanlabs/service/app/domain/userapp"
+	"github.com/baizhigit/go-service/app/domain/userapp"
 )
 
 func parseQueryParams(r *http.Request) (userapp.QueryParams, error) {

@@ -8,10 +8,10 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ardanlabs/service/business/api/dbtest"
-	"github.com/ardanlabs/service/business/api/unittest"
-	"github.com/ardanlabs/service/business/domain/productbus"
-	"github.com/ardanlabs/service/business/domain/userbus"
+	"github.com/baizhigit/go-service/business/api/dbtest"
+	"github.com/baizhigit/go-service/business/api/unittest"
+	"github.com/baizhigit/go-service/business/domain/productbus"
+	"github.com/baizhigit/go-service/business/domain/userbus"
 	"github.com/google/go-cmp/cmp"
 )
 

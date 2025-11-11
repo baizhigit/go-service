@@ -4,7 +4,7 @@ import (
 	"bytes"
 	"strings"
 
-	"github.com/ardanlabs/service/business/domain/homebus"
+	"github.com/baizhigit/go-service/business/domain/homebus"
 )
 
 func (s *Store) applyFilter(filter homebus.QueryFilter, data map[string]interface{}, buf *bytes.Buffer) {

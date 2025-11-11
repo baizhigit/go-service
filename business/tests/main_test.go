@@ -5,8 +5,8 @@ import (
 	"os"
 	"testing"
 
-	"github.com/ardanlabs/service/business/api/dbtest"
-	"github.com/ardanlabs/service/foundation/docker"
+	"github.com/baizhigit/go-service/business/api/dbtest"
+	"github.com/baizhigit/go-service/foundation/docker"
 )
 
 var c *docker.Container

@@ -1,8 +1,8 @@
 package homeapp
 
 import (
-	"github.com/ardanlabs/service/business/api/order"
-	"github.com/ardanlabs/service/business/domain/homebus"
+	"github.com/baizhigit/go-service/business/api/order"
+	"github.com/baizhigit/go-service/business/domain/homebus"
 )
 
 var defaultOrderBy = order.NewBy("home_id", order.ASC)

@@ -3,7 +3,7 @@ package productapi
 import (
 	"net/http"
 
-	"github.com/ardanlabs/service/app/domain/productapp"
+	"github.com/baizhigit/go-service/app/domain/productapp"
 )
 
 func parseQueryParams(r *http.Request) (productapp.QueryParams, error) {

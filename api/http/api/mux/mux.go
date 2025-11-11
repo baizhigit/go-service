@@ -6,11 +6,11 @@ import (
 	"context"
 	"net/http"
 
-	"github.com/ardanlabs/service/api/http/api/mid"
-	"github.com/ardanlabs/service/app/api/auth"
-	"github.com/ardanlabs/service/app/api/authclient"
-	"github.com/ardanlabs/service/foundation/logger"
-	"github.com/ardanlabs/service/foundation/web"
+	"github.com/baizhigit/go-service/api/http/api/mid"
+	"github.com/baizhigit/go-service/app/api/auth"
+	"github.com/baizhigit/go-service/app/api/authclient"
+	"github.com/baizhigit/go-service/foundation/logger"
+	"github.com/baizhigit/go-service/foundation/web"
 	"github.com/jmoiron/sqlx"
 	"go.opentelemetry.io/otel/trace"
 )

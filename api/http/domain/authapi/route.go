@@ -3,10 +3,10 @@ package authapi
 import (
 	"net/http"
 
-	"github.com/ardanlabs/service/api/http/api/mid"
-	"github.com/ardanlabs/service/app/api/auth"
-	"github.com/ardanlabs/service/business/domain/userbus"
-	"github.com/ardanlabs/service/foundation/web"
+	"github.com/baizhigit/go-service/api/http/api/mid"
+	"github.com/baizhigit/go-service/app/api/auth"
+	"github.com/baizhigit/go-service/business/domain/userbus"
+	"github.com/baizhigit/go-service/foundation/web"
 )
 
 // Config contains all the mandatory systems required by handlers.

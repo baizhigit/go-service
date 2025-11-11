@@ -4,11 +4,11 @@ package productapp
 import (
 	"context"
 
-	"github.com/ardanlabs/service/app/api/errs"
-	"github.com/ardanlabs/service/app/api/mid"
-	"github.com/ardanlabs/service/app/api/page"
-	"github.com/ardanlabs/service/business/api/order"
-	"github.com/ardanlabs/service/business/domain/productbus"
+	"github.com/baizhigit/go-service/app/api/errs"
+	"github.com/baizhigit/go-service/app/api/mid"
+	"github.com/baizhigit/go-service/app/api/page"
+	"github.com/baizhigit/go-service/business/api/order"
+	"github.com/baizhigit/go-service/business/domain/productbus"
 )
 
 // App manages the set of app layer api functions for the product domain.

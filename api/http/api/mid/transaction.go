@@ -5,10 +5,10 @@ import (
 	"fmt"
 	"net/http"
 
-	"github.com/ardanlabs/service/app/api/mid"
-	"github.com/ardanlabs/service/business/api/transaction"
-	"github.com/ardanlabs/service/foundation/logger"
-	"github.com/ardanlabs/service/foundation/web"
+	"github.com/baizhigit/go-service/app/api/mid"
+	"github.com/baizhigit/go-service/business/api/transaction"
+	"github.com/baizhigit/go-service/foundation/logger"
+	"github.com/baizhigit/go-service/foundation/web"
 )
 
 // BeginCommitRollback executes the transaction middleware functionality.

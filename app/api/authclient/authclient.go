@@ -11,8 +11,8 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/ardanlabs/service/app/api/errs"
-	"github.com/ardanlabs/service/foundation/logger"
+	"github.com/baizhigit/go-service/app/api/errs"
+	"github.com/baizhigit/go-service/foundation/logger"
 )
 
 // This provides a default client configuration, but it's recommended

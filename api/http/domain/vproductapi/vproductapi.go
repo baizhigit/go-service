@@ -5,8 +5,8 @@ import (
 	"context"
 	"net/http"
 
-	"github.com/ardanlabs/service/app/domain/vproductapp"
-	"github.com/ardanlabs/service/foundation/web"
+	"github.com/baizhigit/go-service/app/domain/vproductapp"
+	"github.com/baizhigit/go-service/foundation/web"
 )
 
 type api struct {

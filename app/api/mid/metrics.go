@@ -3,7 +3,7 @@ package mid
 import (
 	"context"
 
-	"github.com/ardanlabs/service/app/api/metrics"
+	"github.com/baizhigit/go-service/app/api/metrics"
 )
 
 // Metrics updates program counters.

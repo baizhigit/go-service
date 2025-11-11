@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/ardanlabs/service/business/domain/productbus"
+	"github.com/baizhigit/go-service/business/domain/productbus"
 )
 
 func (s *Store) applyFilter(filter productbus.QueryFilter, data map[string]interface{}, buf *bytes.Buffer) {

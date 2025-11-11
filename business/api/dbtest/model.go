@@ -1,9 +1,9 @@
 package dbtest
 
 import (
-	"github.com/ardanlabs/service/business/domain/homebus"
-	"github.com/ardanlabs/service/business/domain/productbus"
-	"github.com/ardanlabs/service/business/domain/userbus"
+	"github.com/baizhigit/go-service/business/domain/homebus"
+	"github.com/baizhigit/go-service/business/domain/productbus"
+	"github.com/baizhigit/go-service/business/domain/userbus"
 )
 
 // User represents an app user specified for the test.

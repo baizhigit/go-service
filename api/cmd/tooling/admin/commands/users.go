@@ -7,10 +7,10 @@ import (
 	"strconv"
 	"time"
 
-	"github.com/ardanlabs/service/business/api/sqldb"
-	"github.com/ardanlabs/service/business/domain/userbus"
-	"github.com/ardanlabs/service/business/domain/userbus/stores/userdb"
-	"github.com/ardanlabs/service/foundation/logger"
+	"github.com/baizhigit/go-service/business/api/sqldb"
+	"github.com/baizhigit/go-service/business/domain/userbus"
+	"github.com/baizhigit/go-service/business/domain/userbus/stores/userdb"
+	"github.com/baizhigit/go-service/foundation/logger"
 	"github.com/go-json-experiment/json"
 )
 

@@ -1,8 +1,8 @@
 package productapp
 
 import (
-	"github.com/ardanlabs/service/business/api/order"
-	"github.com/ardanlabs/service/business/domain/productbus"
+	"github.com/baizhigit/go-service/business/api/order"
+	"github.com/baizhigit/go-service/business/domain/productbus"
 )
 
 var defaultOrderBy = order.NewBy("product_id", order.ASC)

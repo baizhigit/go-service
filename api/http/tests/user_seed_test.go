@@ -4,10 +4,10 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/ardanlabs/service/api/http/api/apitest"
-	"github.com/ardanlabs/service/app/api/auth"
-	"github.com/ardanlabs/service/business/api/dbtest"
-	"github.com/ardanlabs/service/business/domain/userbus"
+	"github.com/baizhigit/go-service/api/http/api/apitest"
+	"github.com/baizhigit/go-service/app/api/auth"
+	"github.com/baizhigit/go-service/business/api/dbtest"
+	"github.com/baizhigit/go-service/business/domain/userbus"
 )
 
 func userSeedData(db *dbtest.Database, ath *auth.Auth) (apitest.SeedData, error) {

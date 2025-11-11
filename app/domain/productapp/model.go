@@ -5,10 +5,10 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/ardanlabs/service/app/api/errs"
-	"github.com/ardanlabs/service/app/api/mid"
-	"github.com/ardanlabs/service/business/domain/productbus"
-	"github.com/ardanlabs/service/foundation/validate"
+	"github.com/baizhigit/go-service/app/api/errs"
+	"github.com/baizhigit/go-service/app/api/mid"
+	"github.com/baizhigit/go-service/business/domain/productbus"
+	"github.com/baizhigit/go-service/foundation/validate"
 )
 
 // QueryParams represents the set of possible query strings.

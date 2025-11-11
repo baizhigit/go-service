@@ -3,7 +3,7 @@ package productbus
 import (
 	"fmt"
 
-	"github.com/ardanlabs/service/foundation/validate"
+	"github.com/baizhigit/go-service/foundation/validate"
 	"github.com/google/uuid"
 )
 

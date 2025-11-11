@@ -4,11 +4,11 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/ardanlabs/service/api/http/api/apitest"
-	"github.com/ardanlabs/service/app/api/auth"
-	"github.com/ardanlabs/service/business/api/dbtest"
-	"github.com/ardanlabs/service/business/domain/homebus"
-	"github.com/ardanlabs/service/business/domain/userbus"
+	"github.com/baizhigit/go-service/api/http/api/apitest"
+	"github.com/baizhigit/go-service/app/api/auth"
+	"github.com/baizhigit/go-service/business/api/dbtest"
+	"github.com/baizhigit/go-service/business/domain/homebus"
+	"github.com/baizhigit/go-service/business/domain/userbus"
 )
 
 func insertHomeSeed(db *dbtest.Database, ath *auth.Auth) (apitest.SeedData, error) {

@@ -3,9 +3,9 @@ package tests
 import (
 	"net/http"
 
-	"github.com/ardanlabs/service/api/http/api/apitest"
-	"github.com/ardanlabs/service/app/api/errs"
-	"github.com/ardanlabs/service/app/domain/productapp"
+	"github.com/baizhigit/go-service/api/http/api/apitest"
+	"github.com/baizhigit/go-service/app/api/errs"
+	"github.com/baizhigit/go-service/app/domain/productapp"
 	"github.com/google/go-cmp/cmp"
 )
 

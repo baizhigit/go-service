@@ -4,13 +4,13 @@ import (
 	"context"
 	"net/http"
 
-	"github.com/ardanlabs/service/app/api/authclient"
-	"github.com/ardanlabs/service/app/api/mid"
-	"github.com/ardanlabs/service/business/domain/homebus"
-	"github.com/ardanlabs/service/business/domain/productbus"
-	"github.com/ardanlabs/service/business/domain/userbus"
-	"github.com/ardanlabs/service/foundation/logger"
-	"github.com/ardanlabs/service/foundation/web"
+	"github.com/baizhigit/go-service/app/api/authclient"
+	"github.com/baizhigit/go-service/app/api/mid"
+	"github.com/baizhigit/go-service/business/domain/homebus"
+	"github.com/baizhigit/go-service/business/domain/productbus"
+	"github.com/baizhigit/go-service/business/domain/userbus"
+	"github.com/baizhigit/go-service/foundation/logger"
+	"github.com/baizhigit/go-service/foundation/web"
 )
 
 // Authorize validates authorization via the auth service.

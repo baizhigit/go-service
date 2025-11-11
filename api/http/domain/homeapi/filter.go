@@ -3,7 +3,7 @@ package homeapi
 import (
 	"net/http"
 
-	"github.com/ardanlabs/service/app/domain/homeapp"
+	"github.com/baizhigit/go-service/app/domain/homeapp"
 )
 
 func parseQueryParams(r *http.Request) (homeapp.QueryParams, error) {
